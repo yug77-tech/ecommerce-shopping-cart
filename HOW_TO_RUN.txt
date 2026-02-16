@@ -1,0 +1,145 @@
+================================================================================
+        E-COMMERCE SHOPPING CART SYSTEM - QUICK START GUIDE
+================================================================================
+
+📋 SYSTEM REQUIREMENTS
+----------------------
+- Java Development Kit (JDK) 8 or higher
+- Any operating system (Windows, macOS, Linux)
+- Terminal/Command Prompt
+
+================================================================================
+
+🚀 METHOD 1: COMPILE AND RUN (RECOMMENDED)
+-------------------------------------------
+
+STEP 1: Open Terminal/Command Prompt
+
+STEP 2: Navigate to project directory
+   cd ecommerce-shopping-cart
+
+STEP 3: Compile all Java files
+   javac -d bin src/main/*.java
+
+STEP 4: Run the application
+   java -cp bin main.ECommerceApp
+
+================================================================================
+
+🚀 METHOD 2: DIRECT COMPILATION
+--------------------------------
+
+STEP 1: Navigate to project directory
+   cd ecommerce-shopping-cart
+
+STEP 2: Compile files
+   javac src/main/*.java
+
+STEP 3: Run the application
+   cd src
+   java main.ECommerceApp
+
+================================================================================
+
+🚀 METHOD 3: USING IDE (Eclipse/IntelliJ IDEA/NetBeans)
+--------------------------------------------------------
+
+STEP 1: Import project into your IDE
+   - File → Open Project → Select ecommerce-shopping-cart folder
+
+STEP 2: Locate main class
+   - Navigate to: src/main/ECommerceApp.java
+
+STEP 3: Run the application
+   - Right-click on ECommerceApp.java → Run
+
+================================================================================
+
+🎯 FIRST TIME USER GUIDE
+-------------------------
+
+After launching the application:
+
+1. Browse Products
+   - Select option 1 from main menu to see all available products
+   - Note the Product IDs (e.g., P001, P002, etc.)
+
+2. Add Products to Cart
+   - Select option 4
+   - Enter Product ID (e.g., P001)
+   - Enter quantity (e.g., 2)
+
+3. View Your Cart
+   - Select option 5 to see cart contents and total
+
+4. Proceed to Checkout
+   - Select option 7
+   - Enter your name and shipping address
+   - Choose payment method
+   - Complete the order
+
+================================================================================
+
+📦 SAMPLE PRODUCTS INCLUDED
+----------------------------
+
+Product ID | Product Name         | Price    | Category
+-----------|---------------------|----------|------------------
+P001       | Laptop              | $899.99  | Electronics
+P002       | Smartphone          | $699.99  | Electronics
+P003       | Headphones          | $199.99  | Electronics
+P004       | Smart Watch         | $249.99  | Electronics
+P005       | Coffee Maker        | $79.99   | Home Appliances
+P006       | Blender             | $49.99   | Home Appliances
+P007       | Running Shoes       | $89.99   | Sports
+P008       | Yoga Mat            | $29.99   | Sports
+P009       | Java Programming    | $39.99   | Books
+P010       | Desk Lamp           | $34.99   | Home & Office
+
+================================================================================
+
+💡 TIPS & TRICKS
+----------------
+
+1. Product Search: Use option 2 to quickly find products by name
+
+2. Category Browsing: Use option 3 to filter products by category
+   Available categories: Electronics, Home Appliances, Sports, Books, Home & Office
+
+3. Cart Management: Use option 6 to update quantities or remove items
+
+4. Stock Awareness: The system shows available stock for each product
+
+5. Payment Methods: 
+   - Credit Card
+   - Debit Card
+   - PayPal
+   - Cash on Delivery
+
+================================================================================
+
+❗ TROUBLESHOOTING
+------------------
+
+Issue: "javac is not recognized"
+Solution: Install JDK and add it to system PATH
+
+Issue: "ClassNotFoundException"
+Solution: Ensure you're in the correct directory and compiled all files
+
+Issue: "Cannot find main class"
+Solution: Use the correct classpath: java -cp bin main.ECommerceApp
+
+================================================================================
+
+📧 SUPPORT
+----------
+
+For questions or issues related to this internship project,
+please reach out through the official internship program channels.
+
+================================================================================
+
+🎉 Enjoy your shopping experience!
+
+================================================================================
